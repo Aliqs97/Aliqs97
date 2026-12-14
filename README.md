@@ -2,42 +2,60 @@
 
 Mechanical Engineering · Mechatronics · Machine Learning
 
-I am interested in developing and applying machine learning methods to scientific and engineering problems.
+I am interested in developing machine learning methods for scientific and engineering problems, particularly where data-driven approaches meet mathematical modeling and physical systems.
 
-My current research direction is **Scientific Machine Learning (SciML)**, at the intersection of machine learning, mathematical modeling, and physical systems. I am particularly interested in combining data-driven learning with scientific structure and evaluating the reliability of learned models.
+My background combines mechanical engineering, mechatronics, control theory, and machine learning. Over time, my interests have evolved toward **Scientific Machine Learning (SciML)** and **AI for Science**, with an emphasis on learning physical dynamics, solving inverse problems, and building reliable scientific models.
 
 ## Research Interests
 
-- Scientific Machine Learning
-- Physics-Informed Machine Learning
+- Scientific Machine Learning (SciML)
+- Physics-Informed Neural Networks (PINNs)
 - Neural Operators and Operator Learning
-- Dynamical Systems and System Identification
 - Inverse Problems and Parameter Estimation
+- Dynamical Systems and System Identification
+- Flow Matching and Generative Modeling
 - Scientific Computing and Computational Modeling
-- Trustworthy Machine Learning for Scientific and Engineering Applications
+- Trustworthy Machine Learning for Engineering Applications
 
-## Technical Focus
+## Technical Background
 
-- **Programming:** Python
-- **Machine Learning frameworks:** PyTorch, TensorFlow
-- **Scientific computing:** NumPy, SciPy, Matplotlib
-- **Methods I am studying and implementing:** PINNs, SINDy, neural networks, numerical methods, and operator learning
+**Machine Learning**
 
-## Research Projects
+- Deep Learning
+- Reinforcement Learning
+- Generative Modeling
+- Flow Matching
 
-This GitHub profile documents research-oriented implementations and experiments that connect mathematical foundations with practical scientific computing.
+**Engineering, Mathematics & Control**
 
-For each project, I aim to include:
+- Nonlinear and Optimal Control
+- Kalman Filtering and State Estimation
+- Dynamical Systems
+- Mathematical Modeling
 
-- A clearly defined scientific or engineering problem
-- Mathematical formulation and assumptions
-- Method implementation and reproducible experiments
-- Results, evaluation, and comparisons where appropriate
-- Limitations and references
+**Scientific Machine Learning**
 
-## Current Direction
+- Physics-Informed Learning
+- Neural Networks and Operator Learning
+- Sparse Identification of Nonlinear Dynamical Systems (SINDy)
+- Numerical Methods for Scientific Computing
 
-Building a foundation in applied Scientific Machine Learning, with an emphasis on modeling physical systems, solving inverse problems, and assessing the reliability of learned scientific models.
+## Tools & Technologies
+
+- **Programming:** Python, MATLAB
+- **ML Frameworks:** PyTorch, TensorFlow
+- **Scientific Computing:** NumPy, SciPy, Matplotlib
+- **Development:** Git, GitHub, Jupyter
+
+## Research & Implementation Projects
+
+This profile documents my learning and research through computational implementations and reproducible experiments.
+
+My goal is to connect mathematical foundations with practical implementations, evaluate model performance, and investigate the limitations and reliability of machine learning methods in scientific and engineering applications.
+
+## Current Research Direction
+
+My current focus is applied Scientific Machine Learning, particularly learning physical systems, solving forward and inverse problems, and exploring neural architectures that can generalize across scientific problems.
 
 ---
 
