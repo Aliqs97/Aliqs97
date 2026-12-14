@@ -1,4 +1,3 @@
-## Hi there 👋
 # Ali | Scientific Machine Learning & AI for Engineering
 
 Mechanical Engineering · Mechatronics · Machine Learning
